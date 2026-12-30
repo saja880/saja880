@@ -7,7 +7,7 @@ I'm an IT graduate of Jazan University, now based in Riyadh. I like to learn by 
 - 🎓 Bachelor's in Information Technology, Jazan University
 - 🏛️ Specialist Member, Saudi Council of Engineers (SCE)
 - 🧭 Interested in systems, infrastructure, cloud, cybersecurity and data
-- 🐍 Currently learning Python
+
 
 ## 🧭 My route so far
 
